@@ -8,6 +8,16 @@
 
 > A list of neat projects made in Belgium
 
+## :cloud: Installation
+
+```sh
+# Using npm
+npm install --save made-in-belgium
+
+# Using yarn
+yarn add made-in-belgium
+```
+
 ## Contents
 
 
